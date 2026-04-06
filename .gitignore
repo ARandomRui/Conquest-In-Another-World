@@ -37,3 +37,12 @@ __screenshots__/
 
 # Vite
 *.timestamp-*-*.mjs
+
+# Environment variables (Crucial for security)
+.env
+.env.local
+.env.*.local
+
+# TypeScript / Testing
+*.tsbuildinfo
+coverage/
